@@ -1,0 +1,105 @@
+body {
+    font-family: Arial;
+    background-color: ghostwhite;
+    color: midnightblue;
+    margin: 0;
+    font-size: 1em;                  /* relative unit */
+}
+
+/* VIEWPORT UNITS: vh and vw depend on the screen size */
+header {
+    background-color: steelblue;
+    color: white;
+    text-align: center;
+    height: 20vh;                    /* 20% of screen height */
+    padding-top: 3vh;
+    box-sizing: border-box;
+}
+
+header h1 {
+    font-size: 5vw;                  /* 5% of screen width, text grows with screen */
+    margin: 0;
+}
+
+.menu {
+    background-color: lightsteelblue;
+    text-align: center;
+    padding: 1em;                    /* relative unit */
+}
+
+.menu a {
+    color: navy;
+    font-weight: bold;
+    margin: 0 1em;
+}
+
+/* MOBILE FIRST: on small screens everything is stacked */
+.container {
+    padding: 2%;                     /* relative unit (percentage) */
+}
+
+.main-news, .side-news, .card {
+    background-color: white;
+    border: 2px solid lightskyblue;
+    padding: 1em;
+    margin-bottom: 1em;
+}
+
+h2, h3 {
+    color: darkcyan;
+}
+
+footer {
+    background-color: steelblue;
+    color: white;
+    text-align: center;
+    padding: 1em;
+}
+
+/* BREAKPOINT 1: tablets (600px and above) */
+@media (min-width: 600px) {
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2%;
+    }
+
+    .main-news {
+        width: 60%;                  /* relative unit */
+    }
+
+    .side-news {
+        width: 35%;
+    }
+
+    .card {
+        width: 46%;
+    }
+
+    body {
+        font-size: 1.1em;
+    }
+}
+
+/* BREAKPOINT 2: desktops (1000px and above) */
+@media (min-width: 400px) {
+    .main-news {
+        width: 65%;
+    }
+
+    .side-news {
+        width: 30%;
+    }
+
+    .card {
+        width: 30%;
+    }
+
+    body {
+        font-size: 1.2em;
+    }
+
+    header h1 {
+        font-size: 4vw;
+    }
+}
