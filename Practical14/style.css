@@ -1,0 +1,111 @@
+body {
+    font-family: Arial;
+    background-color: lavenderblush;
+    color: darkslateblue;
+    margin: 20px;
+}
+
+h1 {
+    color: deeppink;
+    text-align: center;
+}
+
+h2 {
+    color: mediumvioletred;
+}
+
+/* ---------- PSEUDO-CLASSES ---------- */
+
+/* :hover - when the mouse is on the link */
+a {
+    color: purple;
+    margin-right: 15px;
+}
+
+a:hover {
+    color: white;
+    background-color: hotpink;
+}
+
+/* :visited - link that was already opened */
+a:visited {
+    color: gray;
+}
+
+/* :first-child - the first li in the list */
+li:first-child {
+    color: crimson;
+    font-weight: bold;
+}
+
+/* :last-child - the last li in the list */
+li:last-child {
+    color: teal;
+    font-weight: bold;
+}
+
+/* :nth-child(even) - every even paragraph note */
+.note:nth-child(even) {
+    background-color: thistle;
+}
+
+/* :focus - when the user clicks inside the input box */
+input:focus {
+    background-color: lightyellow;
+    border: 2px solid orchid;
+}
+
+/* :active - while the button is being pressed */
+button {
+    background-color: orchid;
+    color: white;
+    padding: 5px 15px;
+    border: none;
+}
+
+button:hover {
+    background-color: purple;
+}
+
+button:active {
+    background-color: crimson;
+}
+
+/* ---------- PSEUDO-ELEMENTS ---------- */
+
+/* ::before - adds content before the heading text */
+h1::before {
+    content: "* ";
+    color: gold;
+}
+
+/* ::after - adds content after the heading text */
+h1::after {
+    content: " *";
+    color: gold;
+}
+
+/* ::before on list items - adds a tick before each subject */
+li::before {
+    content: "✔ ";
+    color: seagreen;
+}
+
+/* ::after on notes - adds a small text after each note */
+.note::after {
+    content: " (Important)";
+    color: coral;
+    font-size: 12px;
+}
+
+/* ::before on labels - adds an arrow before the label text */
+label::before {
+    content: "> ";
+    color: orchid;
+}
+
+/* ::first-letter - styles only the first letter of a paragraph */
+.note::first-letter {
+    font-size: 20px;
+    color: darkmagenta;
+}
