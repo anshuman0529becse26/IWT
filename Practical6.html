@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head >
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login</title>
+</head>
+<body style="background-color: beige; font-style: italic;">
+    <form action="Login-endpoint" method="POST">
+        <fieldset>
+            <legend style="color: brown; font-family: cursive;"">Student registration form</legend>
+            <!-- name and email -->
+   
+    <p>
+        <label for="Full name">Full name:</label>
+        <input type="text" name="Full name" placeholder="Enter Full Name" required minlength="3" maxlength="30" pattern="[A-Za-z ]+" title="Only letters and spaces allowed (3 to 30 characters)">
+        <br>
+        <br>
+        <label for="email">Email Address:</label>
+        <input type="email" name="Email" placeholder="xxxxx@-x-mail.com" required maxlength="50" title="Enter a valid email address">
+        <br>
+        <br>
+        <label for="pwd">Password:</label>
+        <input type="password" id="pwd" name="password" placeholder="Enter your password here" required minlength="8" maxlength="15" pattern="(?=.*[0-9])(?=.*[A-Za-z]).{8,15}" title="8 to 15 characters with at least one letter and one number">
+    </p>
+    <hr>
+    <label for="Age">Age:</label>
+        <input type="number" name="Age" required min="16" max="60">
+        <br>
+        <br>
+        <br>
+        <label for="Gender">Gender:</label>
+                <select id="gender" name="user_gender" required>
+                <option value="">-- Select Gender --</option>
+                <option value="gender">MALE</option>
+                <option value="gender">FEMALE</option>
+                <option value="gender">OTHERS</option>
+                </select>
+                <br>
+                <br>
+                <br>
+        <label for="dob">Date of Birth:</label>
+        <input type="date" name="dob" placeholder="DD/MM/YYYY" required min="1960-01-01" max="2010-12-31">
+
+    <p>
+<br>
+        <label for="course">COURSE:</label>
+                <select id="course" name="user_course" required>
+                <option value="">-- Select Course --</option>
+                <option value="course">B.TECH</option>
+                <option value="course">B.B.A</option>
+                <option value="course">M.B.A</option>
+                <option value="course">B.COM</option>
+                <option value="course">B.C.A</option>
+                <option value="course">M.C.A</option>
+                <option value="course">M.TECH</option>
+                </select>
+    </p>
+    <hr>
+    Hobbies:-
+    <br>
+     <input type="checkbox" name="Singing" value="singing"> Singing
+             <br>
+             <input type="checkbox" name="Dancing"  value="dancing"> Dancing
+             <br>
+             <input type="checkbox" name="Drawing" value="drawing"> Drawing
+             <br>
+            <input type="checkbox" name="athletics" value="athletics">Athletics
+             <br>
+             <input type="checkbox" name="Instumental"  value="instrumental"> Instrumental
+             <br>
+             <input type="checkbox" name="Other creative field" value="others"> Other creative fields
+             <hr>
+            <label for="Address">Address:</label>
+            <textarea style="background-color: bisque; font-style: oblique;" placeholder="Enter full Address here" name="address" required minlength="10" maxlength="150"></textarea>
+            <hr>
+            <p>
+                <button type="submit">Submit Details</button>
+                <p>
+                    <p></p>
+                <button type="reset">Reset Page</button>
+             </p>
+</body>
+</html>
