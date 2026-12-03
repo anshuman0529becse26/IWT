@@ -1,0 +1,81 @@
+/* INHERITANCE:
+   font-family and color are written only for body,
+   but all the text inside the page also gets them */
+body {
+    font-family: Arial;
+    color: darkslateblue;
+    background-color: lavenderblush;
+}
+
+/* ELEMENT SELECTORS */
+h1 {
+    color: purple;
+    text-align: center;
+}
+
+h2 {
+    color: palevioletred;
+}
+
+p {
+    color: green;
+}
+
+/* CLASS SELECTOR */
+.box {
+    background-color: white;
+    border: 2px solid pink;
+    padding: 10px;
+    margin: 10px;
+}
+
+.highlight {
+    color: orchid;
+}
+
+/* ATTRIBUTE SELECTORS */
+a[target="_blank"] {
+    color: crimson;
+}
+
+a[href^="mailto"] {
+    color: mediumpurple;
+}
+
+/* COMBINED SELECTORS */
+/* grouping selector: same style for h1 and h2 */
+h1, h2 {
+    font-family: Verdana;
+}
+
+/* descendant selector: only li inside ul */
+ul li {
+    color: plum;
+}
+
+/* child selector: only span directly inside p */
+p > span {
+    background-color: lavender;
+}
+
+/* element + class selector */
+p.highlight {
+    font-weight: bold;
+}
+/* NAVIGATION MENU */
+.menu {
+    background-color: thistle;
+    text-align: center;
+    padding: 10px;
+}
+
+/* descendant selector: only links inside .menu */
+.menu a {
+    color: indigo;
+    font-weight: bold;
+}
+
+/* attribute selector: links that start with # (links inside the same page) */
+a[href^="#"] {
+    color: darkmagenta;
+}
