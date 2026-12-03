@@ -1,0 +1,56 @@
+body {
+    font-family: Arial;
+    background-color: lemonchiffon;
+    color: saddlebrown;
+    margin: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: tomato;
+}
+
+/* FLEX: navigation menu in a row */
+.menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;   /* alignment */
+    gap: 20px;                 /* spacing */
+    background-color: peachpuff;
+    padding: 10px;
+}
+
+.menu a {
+    color: sienna;
+    font-weight: bold;
+}
+
+/* FLEX: container holds the items */
+.container {
+    display: flex;
+    flex-direction: row;       /* direction */
+    flex-wrap: wrap;           /* wrapping: items move to next line if no space */
+    justify-content: center;   /* alignment: horizontal */
+    align-items: stretch;      /* alignment: vertical, all cards same height */
+    gap: 15px;                 /* spacing */
+}
+
+/* each item card: sizing with flex */
+.item {
+    flex: 1 1 200px;           /* sizing: can grow, can shrink, starts at 200px */
+    max-width: 250px;
+    background-color: white;
+    border: 3px solid orange;
+    padding: 10px;
+    text-align: center;
+}
+
+.item h3 {
+    color: orangered;
+    margin: 0;
+}
+
+.price {
+    color: seagreen;
+    font-weight: bold;
+}
