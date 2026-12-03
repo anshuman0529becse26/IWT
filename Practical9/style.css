@@ -1,0 +1,31 @@
+/* External CSS file */
+
+/* Element selector with colors and typography */
+body {
+    background-color: lightgrey;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+p {
+    color: #333333;
+    line-height: 1.5;
+}
+
+/* Class selectors for text styling */
+.bold-text {
+    font-weight: bold;
+}
+
+.italic-text {
+    font-style: italic;
+}
+
+.underline-text {
+    text-decoration: underline;
+}
+
+.uppercase-text {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
